@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>选课系统 - 可选课程</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="page">
+        <header class="topbar">
+            <h1>可选课程</h1>
+            <p class="subtitle" id="welcome">正在验证登录状态…</p>
+        </header>
+
+        <main class="card">
+            <p id="message" class="message" role="alert" aria-live="polite"></p>
+            <div id="courseArea" class="table-wrap" hidden>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>课程编号</th>
+                            <th>课程名称</th>
+                            <th>教师姓名</th>
+                            <th>学分</th>
+                            <th>课程容量</th>
+                            <th>剩余名额</th>
+                        </tr>
+                    </thead>
+                    <tbody id="courseBody"></tbody>
+                </table>
+            </div>
+            <p id="empty" class="empty" hidden>暂无可选课程</p>
+        </main>
+    </div>
+    <script src="./js/courses.js"></script>
+</body>
+</html>
